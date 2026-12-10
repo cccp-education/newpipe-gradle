@@ -51,6 +51,7 @@ dependencies {
     implementation(libs.bundles.coroutines)
 
     testImplementation(kotlin("test-junit5"))
+    testImplementation(libs.kotlinx.coroutines.test)
     testImplementation(libs.assertj.core)
     testRuntimeOnly(libs.junit.platform.launcher)
 }
@@ -77,7 +78,7 @@ gradlePlugin {
             }
         }
     }
-    website = "https://cheroliv.com"
+    website = "https://cccp.education"
     vcsUrl = "https://github.com/cccp-education/newpipe-gradle.git"
 }
 

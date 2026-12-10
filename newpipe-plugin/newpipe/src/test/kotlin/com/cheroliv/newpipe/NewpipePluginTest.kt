@@ -526,7 +526,7 @@ class NewpipePluginTest {
 //        fun `createCnameFile should create CNAME file with correct content when cname is provided`() {
 //            // Given
 //            @Suppress("LocalVariableName")
-//            val CNAME_VALUE = "test.cheroliv.com"
+//            val CNAME_VALUE = "test.cccp.education"
 //            val siteConfiguration = createFakeSiteConfiguration(CNAME_VALUE)
 //            project.layout.buildDirectory.get().asFile.mkdirs()
 //            val expectedCnameFile: File = project.layout.buildDirectory.run {
@@ -551,7 +551,7 @@ class NewpipePluginTest {
 //                    resolve("CNAME")
 //                        .readText(UTF_8)
 //                        .run(::assertThat)
-//                        .describedAs("CNAME file should contain 'test.cheroliv.com'")
+//                        .describedAs("CNAME file should contain 'test.cccp.education'")
 //                        .contains(CNAME_VALUE)
 //                }
 //            // When
@@ -603,26 +603,26 @@ class NewpipePluginTest {
 //        @Test
 //        fun `createCnameFile should overwrite existing CNAME file`() {
 //            // Given
-//            val siteConfiguration = createFakeSiteConfiguration("new.cheroliv.com")
+//            val siteConfiguration = createFakeSiteConfiguration("new.cccp.education")
 //            project.layout.buildDirectory.get().asFile.mkdirs()
 //            val cnameFile = project.layout.buildDirectory.file(
 //                "${siteConfiguration.bake.destDirPath}/CNAME"
 //            ).get().asFile
 //            cnameFile.parentFile.mkdirs()
-//            cnameFile.writeText("old.cheroliv.com", UTF_8)
+//            cnameFile.writeText("old.cccp.education", UTF_8)
 //
 //            // When
 //            siteConfiguration.createCnameFile(project)
 //
 //            // Then
 //            assertThat(cnameFile).exists().isFile
-//            assertThat(cnameFile.readText(UTF_8)).isEqualTo("new.cheroliv.com")
+//            assertThat(cnameFile.readText(UTF_8)).isEqualTo("new.cccp.education")
 //        }
 //
 //        @Test
 //        fun `createCnameFile should replace existing CNAME directory`() {
 //            // Given
-//            val siteConfiguration = createFakeSiteConfiguration("another.cheroliv.com")
+//            val siteConfiguration = createFakeSiteConfiguration("another.cccp.education")
 //            project.layout.buildDirectory.get().asFile.mkdirs()
 //            val cnameFile = project.layout.buildDirectory.file(
 //                "${siteConfiguration.bake.destDirPath}/CNAME"
@@ -636,7 +636,7 @@ class NewpipePluginTest {
 //
 //            // Then
 //            assertThat(cnameFile).exists().isFile
-//            assertThat(cnameFile.readText(UTF_8)).isEqualTo("another.cheroliv.com")
+//            assertThat(cnameFile.readText(UTF_8)).isEqualTo("another.cccp.education")
 //        }
 //    }
 }
