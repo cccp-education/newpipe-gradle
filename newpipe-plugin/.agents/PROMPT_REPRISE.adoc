@@ -1,7 +1,7 @@
 = PROMPT_REPRISE — NewPipe (Nashville) (Session 008 TERMINÉE → 009)
 :session: 008
-:date: 2026-11-15
-:etat: TERMINÉE
+:date: 2026-12-11
+:etat: Kotlin 2.5.0 aligné. TERMINÉE
 :borough: Nashville
 :session_precedente: 008 — GBL-013-10 (actions node24 + image CI Node 26 LTS) ✅
 _note_ : fichier canonique = `.agents/PROMPT_REPRISE.adoc` (racine de gouvernance
@@ -44,3 +44,8 @@ _note_ : fichier canonique = `.agents/PROMPT_REPRISE.adoc` (racine de gouvernanc
 * `NewPipeExtractor` est **GPL-3.0** : la frontière reste **de données**
   (manifeste + fichiers audio), jamais une dépendance de code des boroughs N2.
 * Zéro secret ; zéro Python ; English only code/tests/features.
+
+== Kotlin 2.5.0 alignment (cross-borough)
+
+* Toml + conventions alignés `2.5.0` / `0.0.28` ; compiles + CI du push.
+* Cadrage kernel : `foundry/public/asciidoc-kernel-gradle/asciidoc-kernel-plugin/.agents/CADRAGE_EPIC_ASCIIDOC_KERNEL.adoc`.
