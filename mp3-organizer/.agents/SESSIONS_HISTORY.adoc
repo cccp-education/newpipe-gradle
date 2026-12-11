@@ -5,3 +5,13 @@
 | 000 | 2026-05-12 | governance | Bootstrap gouvernance agent | 10/10
 |===
 
+
+
+text:::
+
+== Kotlin 2.5.0 alignment (2026-12-11)
+
+* Toml/forces `2.5.0`, conventions `0.0.28`, catalogue MEMPHIS `0.0.176`.
+* Compiles + CI du push. Rapports `.agents/sessions/KOTLIN_2_5_0_ALIGNMENT.adoc` et cadrage `GBL-016`.
+
+text:::
