@@ -8,8 +8,6 @@ plugins {
     alias(libs.plugins.publish)
 }
 
-import org.gradle.plugin.compatibility.compatibility
-
 group = "education.cccp"
 version = libs.plugins.newpipe.get().version
 
