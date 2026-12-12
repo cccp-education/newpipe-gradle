@@ -60,3 +60,7 @@ publication. Rapport `.agents/sessions/007-eager-publication-jitpack-only.adoc`.
 `sha256:03ead378…` (rebâtie Node 26.13.1). Aucun `setup-node` dans ce dépôt.
 CI « Test » **verte** : run `43683437649` (`614b530`) et `43690092010`
 (`ec34c49`). Rapport `.agents/sessions/008-gbl-013-10-node26-actions.adoc`.
+
+== Session 388 — maintenance transverse (2026-12-12)
+
+Workspace Gradle 9.9.4 (wrapper + conventions 0.0.29), dépendances sûres alignées sur le BOM 0.0.183 (jackson 2.21.2, cucumber 7.34.3, junit-platform 1.14.3, testcontainers 1.21.4, logback 1.5.32, mockito 5.23/6.2.3, assertj 3.27.7, docker-java 3.7.0, jgit 7.8, rdbc-pool 1.0.2, xz 1.12, asciidoctorj-diagram 3.2.1/1.2026.2). Changements build-only.
