@@ -1,3 +1,4 @@
+_Derniere mise a jour : 2026-12-16 — Session 010 — hygiène AsciiDoc (0 ERROR/0 WARNING sur `INDEX.adoc`, `TEST_COVERAGE_ANALYSIS.adoc`)._
 _Derniere mise a jour : 2026-11-15 — Session 008 — GBL-013-10 : actions `node24`-natives (`checkout@v7`, `setup-gradle@v6`, `setup-java@v6`) + image CI Node 26 LTS (`sha256:03ead378…`) ; CI « Test » verte (`43683437649`, `43690092010`)_
 
 == Session 008 — GBL-013-10 : actions `node24`-natives et image CI Node 26 LTS (2026-11-15)
