@@ -89,7 +89,7 @@ _Sessions antérieures_ : le projet `newpipe-gradle/` a 9 sessions pré-gouverna
 | LLM | Intégration IA (création from scratch) | En attente | 🔴
 | Music | Producteur bibliothèque musicale (`music-library.json`, licence fail-closed) | US-1 ✅ (S-004) | 🟢
 | Test | Augmenter couverture de tests (>50%) | En attente | 🟠
-===
+|===
 
 == Portefeuille de Projets
 

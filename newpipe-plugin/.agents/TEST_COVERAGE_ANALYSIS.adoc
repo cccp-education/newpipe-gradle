@@ -27,7 +27,7 @@ Ce fichier suit l'état des tests du plugin.
 |===
 | Session | Tests ajoutés | Tests modifiés | Couverture
 | 000 | 0 | 0 | ~80+ tests (historique), couverture exacte à mesurer
-===
+|===
 
 == Résumé État
 
