@@ -1,0 +1,21 @@
+= Session 001 — CI de validation en manuel (vague S-430)
+:session: 001
+:date: 2026-12-17
+:statut: ✅ config-only, aucun code métier modifié
+
+== Fait
+
+* `.github/workflows/test.yml` : `workflow_dispatch` seul (plus de `push`/`pull_request`).
+* Le workflow de génération README conserve son `push` filtré par `paths`.
+
+== Motif
+
+Revue racine `CODE_REVIEW_CI_GOVERNANCE.adoc` (S-430) : les runs de validation
+déclenchés par des commits de documentation et la matrice systématique bloquaient
+la boucle. Décisions CI-GOV-1/2.
+
+== Commande
+
+----
+gh workflow run test.yml --repo cccp-education/newpipe-gradle
+----
